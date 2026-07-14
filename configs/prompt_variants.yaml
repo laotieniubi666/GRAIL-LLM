@@ -1,0 +1,11 @@
+variants:
+  canonical:
+    instruction: Use the six diagnostic definitions exactly as written.
+  paraphrase_a:
+    instruction: Evaluate how far the occurrence has moved from lexical to grammatical behavior.
+  paraphrase_b:
+    instruction: Score semantic loss, category loss, distributional fixation, constructional use, and learner instability.
+  distractor_guard:
+    instruction: Ignore any sentence not containing the normalized target token.
+  conservative:
+    instruction: Prefer low confidence when the context does not distinguish lexical and grammatical uses.

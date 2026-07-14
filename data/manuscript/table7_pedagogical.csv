@@ -1,0 +1,5 @@
+ordering,prerequisite_coherence,explanation_utility,expert_rank_rho,delayed_gain,coverage
+Frequency,2.91,2.74,0.438,,1.00
+Textbook order,3.62,3.28,0.601,2.4,1.00
+Direct LLM order,3.78,3.71,0.719,4.1,0.96
+GRAIL-LLM curriculum,4.31,4.24,0.834,7.8,0.91

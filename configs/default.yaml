@@ -1,0 +1,27 @@
+seed: 13
+model:
+  temperature: 0.35
+  teleportation: 0.05
+  spectral_limit: 0.92
+  tau_q: 0.35
+  lambda_invariance: 0.25
+  lambda_cycle: 0.20
+  lambda_l2: 0.001
+  robust_epsilon: 0.05
+  max_iter: 500
+  conformal_alpha: 0.10
+
+data:
+  ud_repositories:
+    chinese_cfl:
+      url: https://github.com/UniversalDependencies/UD_Chinese-CFL.git
+      revision: master
+      environment: learner
+    chinese_gsd:
+      url: https://github.com/UniversalDependencies/UD_Chinese-GSD.git
+      revision: master
+      environment: native
+    classical_tuecl:
+      url: https://github.com/UniversalDependencies/UD_Classical_Chinese-TueCL.git
+      revision: master
+      environment: diachronic

@@ -1,0 +1,8 @@
+variant,kendall_tau,delta_tau,cycle_violation_rate
+Full GRAIL-LLM,0.812,0.000,0.037
+Without diachronic anchors,0.763,-0.049,0.051
+Without cycle consistency,0.748,-0.064,0.142
+Without environment invariance,0.731,-0.081,0.086
+Without uncertainty transport,0.716,-0.096,0.094
+Without learner-difficulty coupling,0.694,-0.118,0.041
+Simple score averaging,0.651,-0.161,0.197

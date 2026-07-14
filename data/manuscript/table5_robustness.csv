@@ -1,0 +1,5 @@
+method,perturb_10,perturb_20,perturb_30,no_learner,no_diachronic
+Corpus-feature ordinal,0.583,0.551,0.511,0.548,0.566
+Qwen2.5-7B prompting,0.638,0.572,0.496,0.603,0.621
+DeepSeek-V2-Lite prompting,0.659,0.602,0.531,0.619,0.638
+GRAIL-LLM,0.795,0.762,0.711,0.748,0.763

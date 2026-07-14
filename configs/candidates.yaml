@@ -1,0 +1,71 @@
+candidates:
+  - form: 在
+    pinyin: zai
+    stage: 1
+  - form: 从
+    pinyin: cong
+    stage: 1
+  - form: 到
+    pinyin: dao
+    stage: 1
+  - form: 向
+    pinyin: xiang
+    stage: 2
+  - form: 往
+    pinyin: wang
+    stage: 2
+  - form: 跟
+    pinyin: gen
+    stage: 2
+  - form: 给
+    pinyin: gei
+    stage: 2
+  - form: 经过
+    pinyin: jingguo
+    stage: 2
+  - form: 通过
+    pinyin: tongguo
+    stage: 3
+  - form: 对
+    pinyin: dui
+    stage: 3
+  - form: 由
+    pinyin: you
+    stage: 3
+  - form: 用
+    pinyin: yong
+    stage: 3
+  - form: 为
+    pinyin: wei
+    stage: 3
+  - form: 于
+    pinyin: yu
+    stage: 4
+  - form: 以
+    pinyin: yi
+    stage: 4
+  - form: 关于
+    pinyin: guanyu
+    stage: 4
+  - form: 对于
+    pinyin: duiyu
+    stage: 4
+  - form: 为了
+    pinyin: weile
+    stage: 4
+  - form: 把
+    pinyin: ba
+    stage: 5
+  - form: 被
+    pinyin: bei
+    stage: 5
+
+aliases:
+  於: 于
+  從: 从
+  對: 对
+  關於: 关于
+  對於: 对于
+  經過: 经过
+  給: 给
+  為了: 为了

@@ -1,0 +1,7 @@
+method,kendall_tau,spearman_rho,pairwise_f1,stage_macro_f1,ece
+Frequency heuristic,0.412,0.438,0.319,0.571,0.284
+Corpus-feature ordinal,0.603,0.627,0.486,0.683,0.192
+Qwen2.5-7B prompting,0.681,0.704,0.552,0.721,0.148
+Llama-3.1-8B prompting,0.655,0.678,0.527,0.703,0.161
+DeepSeek-V2-Lite prompting,0.697,0.719,0.571,0.736,0.139
+GRAIL-LLM,0.812,0.834,0.706,0.824,0.081

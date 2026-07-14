@@ -1,0 +1,5 @@
+method,accuracy,qwk,mae,brier,coverage,set_size
+Corpus-feature ordinal,0.683,0.711,0.421,0.238,0.885,1.83
+Qwen2.5-7B prompting,0.721,0.748,0.368,0.204,0.872,1.76
+DeepSeek-V2-Lite prompting,0.736,0.762,0.347,0.191,0.881,1.71
+GRAIL-LLM,0.824,0.851,0.231,0.128,0.903,1.42
